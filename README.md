@@ -201,7 +201,9 @@ Zarkdown 的语法符号全部位于键盘主键区，无需按 Shift 键，写�
 目前还没有自动转换工具，但 Zarkdown 语法简单直观，手动转换成本很低。未来可能会提供
 
 ---
+## Security
 
+请参阅 [SECURITY.md](SECURITY.md) 了解如何报告安全漏洞。
 
 Happy Writing with Zarkdown!
 
